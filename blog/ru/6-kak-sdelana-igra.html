@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Как сделана игра</title>
+<meta name="description" content="Игра сделана на Opus 5.5. Эта нейросеть написала код: движение, бои, боссов, уровни, свет, управление на телефоне. Я придумывал, что должно происходить, играл, находил ошибки и про"><meta property="og:type" content="article"><meta property="og:title" content="Как сделана игра"><meta property="og:description" content="Игра сделана на Opus 5.5. Эта нейросеть написала код: движение, бои, боссов, уровни, свет, управление на телефоне. Я придумывал, что должно происходить, играл, находил ошибки и про"><meta property="og:url" content="https://novell779.github.io/er-toshtuk/blog/ru/6-kak-sdelana-igra.html"><meta property="og:image" content="https://novell779.github.io/er-toshtuk/blog/img/shot_2a.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@500;700&display=swap"><style>*{box-sizing:border-box}body{margin:0;background:#0b0910;color:#f3eadb;font:18px/1.65 Manrope,system-ui,sans-serif}a{color:#f5b83d}main{max-width:760px;margin:0 auto;padding:24px 20px 80px}
+nav{max-width:760px;margin:0 auto;padding:18px 20px 0;display:flex;gap:20px;flex-wrap:wrap;font-size:16px}nav a{text-decoration:none}nav .l{margin-left:auto}
+h1,h2{font-family:Forum,'Times New Roman',serif;font-weight:400;line-height:1.15;text-wrap:balance}h1{font-size:clamp(32px,6vw,50px);margin:20px 0 26px}h2{font-size:28px;margin:42px 0 10px;color:#ffe2b0}
+img{width:100%;height:auto;border-radius:10px;display:block;margin:22px 0}blockquote{margin:0 0 22px;padding:12px 18px;background:#1c1624;border-radius:8px}blockquote p{margin:0}
+.t{overflow-x:auto}table{border-collapse:collapse;font-size:16px;min-width:520px;width:100%}td,th{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #3a3044}
+.pn{display:flex;justify-content:space-between;gap:24px;margin-top:56px;padding-top:20px;border-top:1px solid #3a3044;font-size:16px}
+.list{list-style:none;padding:0}.list a{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid #3a3044;text-decoration:none;color:#f3eadb;font:24px/1.2 Forum,serif}.list a:hover{color:#f5b83d}.list img{margin:0;aspect-ratio:16/9;object-fit:cover}@media(max-width:560px){.list a{grid-template-columns:110px 1fr;font-size:20px;gap:14px}}</style></head>
+<body><nav><a href="../../">▶ Играть</a><a href="../index.html">Все выпуски</a><a class="l" href="../en/6-how-it-was-made.html">English</a></nav><main><h1>Как сделана игра</h1>
+<p><img alt="Подземная степь" src="../../blog/img/shot_2a.jpg" /></p>
+<p>Игра сделана на <strong>Opus 5.5</strong>. Эта нейросеть написала код: движение, бои, боссов, уровни, свет, управление на телефоне. Я придумывал, что должно происходить, играл, находил ошибки и просил переделать.</p>
+<h2>Чем занимался я</h2>
+<p>Выбрал историю и героев, решил, что Бекторо не будет злодейкой, и отбирал, как всё должно выглядеть. Много раз я говорил «нет»:</p>
+<ul>
+<li>Первый вариант Көк-Дөө забраковал: в нём не было ничего кыргызского.</li>
+<li>Волки нападали нелепо, пришлось переделывать прыжок и бег.</li>
+<li>Камень на шее Желтамана двигался вместе с руками. Камень так не делает.</li>
+<li>Копейщик теперь замахивается, прежде чем бросить копьё.</li>
+</ul>
+<h2>Из чего собрана игра</h2>
+<div class="t"><table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Чем сделано</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Код</td>
+<td>Opus 5.5</td>
+</tr>
+<tr>
+<td>3D-графика в браузере</td>
+<td>Three.js</td>
+</tr>
+<tr>
+<td>Модели героев</td>
+<td>Hunyuan 3D, доработка в Blender</td>
+</tr>
+<tr>
+<td>Картинки сюжетных сцен и фоны</td>
+<td>ChatGPT</td>
+</tr>
+<tr>
+<td>Трава и деревья</td>
+<td>набор Quaternius (CC0) и рисованные спрайты</td>
+</tr>
+<tr>
+<td>Музыка</td>
+<td>создана программой, в духе кыргызских күү</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Что внутри</h2>
+<ul>
+<li>5 уровней: от падения сквозь огонь до мирового дерева</li>
+<li>2 босса и финал без боя</li>
+<li>Два спутника, которые сражаются рядом</li>
+<li>Лазание по скалам, рывок, щит, двойной прыжок</li>
+</ul>
+<p><img alt="Логово Көк-Дөө" src="../../blog/img/shot_4a.jpg" /></p>
+<h2>Что я понял</h2>
+<p>Нейросеть быстро пишет код, но не чувствует, чем тебетей отличается от калпака и почему эта история важна. Это должен знать человек. Поэтому нашу культуру должны рассказывать мы сами.</p>
+<p><strong><a href="https://novell779.github.io/er-toshtuk/">▶ Играть</a></strong></p><div class="pn"><a href="5-istochniki.html">← Откуда мы знаем эту историю: записи и все ссылки</a></div></main></body></html>
